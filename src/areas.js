@@ -86,7 +86,7 @@ const AI_POC = {
         { icon: 'Lightbulb', name: 'What we have learned', line: 'Adoption is paced by people, data and governance', status: 'complete', statusText: 'Learned',
           detail: { text: 'AI capability is advancing rapidly, but meaningful enterprise adoption is paced by stakeholder involvement, information dependencies, governance and workflow integration.' } },
         { icon: 'KeyRound', name: 'The hurdle we are clearing', line: 'Licences, approved environments, infrastructure', status: 'progress', statusText: 'In progress',
-          detail: { text: 'Securing appropriate enterprise AI licensing, approved environments and fit-for-purpose infrastructure to move demonstrated capabilities towards operational deployment.', rows: [['Under way', 'Licence motivations · Microsoft POC environment']] } },
+          detail: { text: 'Securing appropriate enterprise AI licensing, approved environments and fit-for-purpose infrastructure to move demonstrated capabilities towards operational deployment.', rows: [['Under way', 'Licence motivations · working directly with Microsoft · other routes to the right architecture']] } },
       ],
     },
     {

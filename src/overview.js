@@ -24,7 +24,7 @@ const OVERVIEW = {
             { label: 'Fixed Assets & Project Accounting', icon: 'Landmark', tab: 'cwip/agenda', line: 'Capital performance, portfolio, business units, asset verification', who: 'Hannes Joubert' },
             { label: 'Transformation', icon: 'Sparkles', tab: 'transformation/transformation', line: 'Automation for Finance and Fixed Assets, done, under way, next', who: 'Mohamed Nomani' },
             { label: 'Analytics', icon: 'BarChart3', tab: 'analytics/analytics', line: 'Models and dashboards for Finance and Fixed Assets', who: 'Dani Viljoen' },
-            { label: 'AI', icon: 'BrainCircuit', tab: 'ai/learned', line: 'What we learned, the Microsoft POC and enablement, and the path to value', who: 'Mohamed and Dani' },
+            { label: 'AI', icon: 'BrainCircuit', tab: 'ai/learned', line: 'What we learned, enablement and the path to value', who: 'Mohamed and Dani' },
           ],
         },
       ],

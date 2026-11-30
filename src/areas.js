@@ -62,31 +62,40 @@ const AI_LEARNED = {
 }
 
 const AI_POC = {
-  id: 'poc', label: 'Microsoft POC', owner: { name: 'Mohamed Nomani · Dani Viljoen', role: 'Capgemini Transformation and Analytics' }, title: 'The POC proved the use case; enablement is the hurdle we are clearing',
+  id: 'poc', label: 'Enablement', owner: { name: 'Mohamed Nomani · Dani Viljoen', role: 'Capgemini Transformation and Analytics' }, title: 'The capability has been demonstrated. The next challenge is enterprise enablement.',
   blocks: [
     {
-      type: 'arch', span: 8, rows: 6, title: 'Enterprise AI POC with Microsoft · SAP contract operationalisation · click an outcome',
+      type: 'arch', span: 8, rows: 7, title: 'From business problem to embedded intelligence · click an outcome',
       sources: [
-        { icon: 'FileText', name: 'Signed contracts', sub: 'Real Telkom contracts' },
-        { icon: 'Database', name: 'SAP data', sub: 'Vendors and conditions' },
+        { icon: 'Database', name: 'Enterprise information', sub: 'Data and knowledge' },
+        { icon: 'Workflow', name: 'Business processes', sub: 'Existing workflows' },
+        { icon: 'ShieldCheck', name: 'Business rules', sub: 'Context and controls' },
       ],
-      core: { kicker: 'Capgemini Transformation + Analytics', name: 'ContractOps', icon: 'BrainCircuit', sub: 'Built · moving to Microsoft POC', status: 'progress', statusText: 'Microsoft POC' },
+      core: { kicker: 'Conceptual implementation model', name: 'Enterprise AI capability', icon: 'Network', sub: 'Purpose-built · governed · integrated' },
       outputs: [
-        { icon: 'ScanText', name: 'Terms extracted', metric: 'Rates, dates', detail: { text: 'AI reads each signed contract and pulls out pricing, escalations, dates and obligations into a structured record.', rows: [['Today', 'Read and keyed by hand'], ['Control', 'Person confirms each extract']] } },
-        { icon: 'Settings2', name: 'SAP set-up', metric: 'For approval', detail: { text: 'Prepares the SAP contract and condition set-up from the extracted terms, for a person to approve before it is loaded.', rows: [['Benefit', 'Faster, consistent contract set-up']] } },
-        { icon: 'ShieldCheck', name: 'Invoice vs contract', metric: 'Before payment', detail: { text: 'Compares invoiced rates and escalations with the contract and flags differences before payment is released.', rows: [['Benefit', 'Stops over-payments at source']] } },
-        { icon: 'BellRing', name: 'Obligation alerts', metric: 'Renewals', detail: { text: 'Warns owners ahead of renewals, expiries and escalation dates.', rows: [['Benefit', 'No missed renewals or escalations']] } },
+        { icon: 'Sparkles', name: 'Intelligent outputs', metric: 'Context-specific', detail: { text: 'Results grounded in enterprise information and business rules, not generic answers.' } },
+        { icon: 'Repeat', name: 'Workflow enablement', metric: 'Repeatable tasks', detail: { text: 'AI embedded in existing workflows to carry out specific, repeatable business tasks.' } },
+        { icon: 'UserCheck', name: 'Decision support', metric: 'Human oversight', detail: { text: 'People stay in control: AI prepares and recommends, people review and act.' } },
       ],
     },
     {
-      type: 'cards', span: 4, rows: 6, cols: 1, list: true, title: 'Enablement · clearing the hurdle',
+      type: 'cards', span: 4, rows: 7, cols: 1, list: true, title: 'Where we are',
       items: [
-        { icon: 'CheckCircle2', name: 'Use case proved', line: 'Contract packs to SAP-ready requirements', status: 'live', statusText: 'Done',
-          detail: { text: 'Evidence-cited SAP readiness report, prioritised missing-information register and clear human-review points, built with the Telkom team.' } },
-        { icon: 'KeyRound', name: 'Microsoft enterprise AI access', line: 'Telkom AI licences not yet provisioned', status: 'confirm', statusText: 'Motivation',
-          detail: { text: 'Motivations are in progress so the Shared Services team can work in Telkom\'s chosen AI ecosystem.' } },
-        { icon: 'Server', name: 'Microsoft POC environment', line: 'Built solution moves into it', status: 'progress', statusText: 'In progress',
-          detail: { text: 'Microsoft provides the POC environment; the solution already built is lifted and shifted into it.' } },
+        { icon: 'CheckCircle2', name: 'What we have demonstrated', line: 'Enterprise information and business logic on repeatable tasks', status: 'live', statusText: 'Done',
+          detail: { text: 'Practical AI development has shown the potential to apply enterprise information and business logic to specific, repeatable business tasks, moving beyond conventional personal AI productivity.' } },
+        { icon: 'Lightbulb', name: 'What we have learned', line: 'Adoption is paced by people, data and governance', status: 'complete', statusText: 'Learned',
+          detail: { text: 'AI capability is advancing rapidly, but meaningful enterprise adoption is paced by stakeholder involvement, information dependencies, governance and workflow integration.' } },
+        { icon: 'KeyRound', name: 'The hurdle we are clearing', line: 'Licences, approved environments, infrastructure', status: 'progress', statusText: 'In progress',
+          detail: { text: 'Securing appropriate enterprise AI licensing, approved environments and fit-for-purpose infrastructure to move demonstrated capabilities towards operational deployment.', rows: [['Under way', 'Licence motivations · Microsoft POC environment']] } },
+      ],
+    },
+    {
+      type: 'tiles', span: 12, rows: 2, cols: 4, title: 'The value potential demonstrated',
+      items: [
+        { label: 'Less time on manual, repeatable work', value: 'Reduced manual effort', tone: 'grey' },
+        { label: 'The same rules applied every time', value: 'Consistent execution', tone: 'grey' },
+        { label: 'Intelligence inside the existing workflow', value: 'Workflow intelligence', tone: 'grey' },
+        { label: 'A shared capability, not one person\'s helper', value: 'Scalable team productivity', tone: 'grey' },
       ],
     },
   ],

@@ -20,11 +20,11 @@ const OVERVIEW = {
         },
         {
           type: 'agenda', span: 12, rows: 5, items: [
-            { label: 'Finance & Accounting', icon: 'Wallet', tab: 'finance/agenda', line: 'Since last EBR, H1 highlights, H2 focus areas, way forward', who: 'Claude Naidu' },
-            { label: 'Fixed Assets & Project Accounting', icon: 'Landmark', tab: 'cwip/agenda', line: 'Capital performance, portfolio, business units, asset verification', who: 'Hannes Joubert' },
-            { label: 'Transformation', icon: 'Sparkles', tab: 'transformation/transformation', line: 'Automation for Finance and Fixed Assets, done, under way, next', who: 'Mohamed Nomani' },
-            { label: 'Analytics', icon: 'BarChart3', tab: 'analytics/analytics', line: 'Models and dashboards for Finance and Fixed Assets', who: 'Dani Viljoen' },
-            { label: 'AI', icon: 'BrainCircuit', tab: 'ai/learned', line: 'What we learned, our AI capability and the path to value', who: 'Mohamed and Dani' },
+            { label: 'Finance & Accounting', icon: 'Wallet', tab: 'finance/agenda', line: 'Since last EBR, H1 highlights, H2 focus areas, way forward' },
+            { label: 'Fixed Assets & Project Accounting', icon: 'Landmark', tab: 'cwip/agenda', line: 'Capital performance, portfolio, business units, asset verification' },
+            { label: 'Transformation', icon: 'Sparkles', tab: 'transformation/transformation', line: 'Automation for Finance and Fixed Assets, done, under way, next' },
+            { label: 'Analytics', icon: 'BarChart3', tab: 'analytics/analytics', line: 'Models and dashboards for Finance and Fixed Assets' },
+            { label: 'AI', icon: 'BrainCircuit', tab: 'ai/learned', line: 'What we learned, our AI capability and the path to value' },
           ],
         },
       ],
